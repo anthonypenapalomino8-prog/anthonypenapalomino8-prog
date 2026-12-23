@@ -1,4 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 120" width="800" height="120" role="img" aria-label="Repository statistics" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-<rect x="1" y="1" width="798" height="118" rx="14" fill="#07111f" stroke="#17324f" stroke-width="2"/>
-<text x="400" y="55" font-size="20" fill="#f1f7ff" font-weight="600" text-anchor="middle">Repository statistics</text><text x="400" y="85" font-size="14" fill="#7891ad" font-weight="400" text-anchor="middle">Generated on the first workflow run.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" role="img" aria-label="Repository statistics. Public projects 1, Stars earned 0, Followers 0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="798" height="338" rx="14" fill="#07111f" stroke="#17324f" stroke-width="2"/>
+<text x="140" y="70" font-size="38" fill="#f1f7ff" font-weight="700" text-anchor="middle">1</text>
+<text x="140" y="98" font-size="15" fill="#7891ad" font-weight="400" text-anchor="middle">Public projects</text>
+<text x="400" y="70" font-size="38" fill="#f1f7ff" font-weight="700" text-anchor="middle">0</text>
+<text x="400" y="98" font-size="15" fill="#7891ad" font-weight="400" text-anchor="middle">Stars earned</text>
+<text x="660" y="70" font-size="38" fill="#f1f7ff" font-weight="700" text-anchor="middle">0</text>
+<text x="660" y="98" font-size="15" fill="#7891ad" font-weight="400" text-anchor="middle">Followers</text>
+<text x="30" y="145" font-size="17" fill="#f1f7ff" font-weight="600" text-anchor="start">Languages by code size</text>
+<text x="30" y="178" font-size="15" fill="#b4c6dc" font-weight="400" text-anchor="start">Python</text>
+<rect x="190" y="167" width="490" height="10" rx="5" fill="#17324f"/>
+<rect x="190" y="167" width="366.3" height="10" rx="5" fill="#22d3ee"/>
+<text x="770" y="178" font-size="15" fill="#7891ad" font-weight="400" text-anchor="end">74.8%</text>
+<text x="30" y="210" font-size="15" fill="#b4c6dc" font-weight="400" text-anchor="start">TypeScript</text>
+<rect x="190" y="199" width="490" height="10" rx="5" fill="#17324f"/>
+<rect x="190" y="199" width="118.2" height="10" rx="5" fill="#2f81f7"/>
+<text x="770" y="210" font-size="15" fill="#7891ad" font-weight="400" text-anchor="end">24.1%</text>
+<text x="30" y="242" font-size="15" fill="#b4c6dc" font-weight="400" text-anchor="start">Dockerfile</text>
+<rect x="190" y="231" width="490" height="10" rx="5" fill="#17324f"/>
+<rect x="190" y="231" width="4.0" height="10" rx="5" fill="#7dd3fc"/>
+<text x="770" y="242" font-size="15" fill="#7891ad" font-weight="400" text-anchor="end">0.6%</text>
+<text x="30" y="274" font-size="15" fill="#b4c6dc" font-weight="400" text-anchor="start">JavaScript</text>
+<rect x="190" y="263" width="490" height="10" rx="5" fill="#17324f"/>
+<rect x="190" y="263" width="4.0" height="10" rx="5" fill="#1d4ed8"/>
+<text x="770" y="274" font-size="15" fill="#7891ad" font-weight="400" text-anchor="end">0.3%</text>
+<text x="30" y="306" font-size="15" fill="#b4c6dc" font-weight="400" text-anchor="start">CSS</text>
+<rect x="190" y="295" width="490" height="10" rx="5" fill="#17324f"/>
+<rect x="190" y="295" width="4.0" height="10" rx="5" fill="#0e7490"/>
+<text x="770" y="306" font-size="15" fill="#7891ad" font-weight="400" text-anchor="end">0.2%</text>
 </svg>
