@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-label="sentinel-x: Defensive vulnerability management platform that correlates real scanner findings with assets and explains remediation priority. FastAPI, Next.js, PostgreSQL." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="598" height="218" rx="14" fill="#07111f" stroke="#17324f" stroke-width="2"/>
+<rect x="28" y="30" width="5" height="28" rx="2" fill="#22d3ee"/>
+<text x="46" y="53" font-size="25" fill="#f1f7ff" font-weight="700" text-anchor="start">sentinel-x</text>
+<text x="28" y="94" font-size="17" fill="#b4c6dc" font-weight="400" text-anchor="start">Defensive vulnerability management platform that correlates</text>
+<text x="28" y="119" font-size="17" fill="#b4c6dc" font-weight="400" text-anchor="start">real scanner findings with assets and explains remediation</text>
+<text x="28" y="144" font-size="17" fill="#b4c6dc" font-weight="400" text-anchor="start">priority. FastAPI, Next.js, PostgreSQL.</text>
+<circle cx="34" cy="187" r="6" fill="#2f81f7"/>
+<text x="48" y="193" font-size="15" fill="#7891ad" font-weight="400" text-anchor="start">Python</text>
+<text x="572" y="193" font-size="15" fill="#7891ad" font-weight="400" text-anchor="end">★ 0</text>
+</svg>

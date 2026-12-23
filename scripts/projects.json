@@ -1,0 +1,8 @@
+{
+  "featured": ["sentinel-x"],
+  "featured_limit": 3,
+  "hidden": [],
+  "descriptions": {
+    "sentinel-x": "Defensive vulnerability management platform that correlates real scanner findings with assets and explains remediation priority. FastAPI, Next.js, PostgreSQL."
+  }
+}

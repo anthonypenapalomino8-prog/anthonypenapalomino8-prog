@@ -1,28 +1,74 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
+    <img src="assets/header.svg" width="100%" alt="Anthony Peña, Systems Engineering student in Lima, Peru. Software, mobile, backend, networks, databases and data.">
+  </picture>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:005C97,100:00D4FF&height=220&section=header&text=Anthony%20Pe%C3%B1a&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Systems%20Engineering%20%7C%20Software%20Development&descSize=18&descAlignY=60" />
+## About me
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Systems+Engineering+Student;Software+%26+Mobile+Development;Networking+%26+Infrastructure;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
+I’m a Systems Engineering student at **Universidad Autónoma del Perú**, based in Lima. I enjoy building technology solutions and understanding how their parts fit together, from the interface to the API, the data and the network underneath.
 
-<br>
+My interests are software and mobile development, backend, networking, databases, data analysis and systems architecture.
 
-![Profile Views](https://komarev.com/ghpvc/?username=anthonypenapalomino8-prog&label=Profile%20Views&color=00aaff&style=flat)
-![GitHub followers](https://img.shields.io/github/followers/anthonypenapalomino8-prog?style=flat&color=00aaff)
+<img src="assets/divider.svg" width="100%" alt="">
 
-</div>
+## Tech stack
 
----
+### In my public code
 
-## 👨‍💻 About Me
+<p>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,react,nextjs,tailwind,postgres,redis,git,github,githubactions&theme=dark&perline=11" alt="Python, FastAPI, TypeScript, React, Next.js, Tailwind CSS, PostgreSQL, Redis, Git, GitHub, GitHub Actions">
+</p>
 
-```yaml
-name: Anthony Peña
-location: Lima, Peru
-education: Systems Engineering
-university: Universidad Autónoma del Perú
-interests:
-  - Software Development
-  - Android Development
-  - Computer Networks
-  - Backend Development
-  - Data Analysis
+| Area | Technologies |
+| :-- | :-- |
+| Programming languages | Python, TypeScript |
+| Backend development | FastAPI, SQLAlchemy, Alembic, Celery |
+| Web development | Next.js, React, Tailwind CSS |
+| Databases | PostgreSQL, SQLite, Redis |
+| Development tools | Git, GitHub, GitHub Actions |
+
+### Studied and practicing
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,kotlin,androidstudio,gradle,html,css,js,mysql,vscode,windows&theme=dark&perline=11" alt="Java, Kotlin, Android Studio, Gradle, HTML, CSS, JavaScript, MySQL, Visual Studio Code, Windows">
+</p>
+
+| Area | Technologies |
+| :-- | :-- |
+| Programming and mobile | Java, Kotlin, Android Studio, Gradle |
+| Web | HTML, CSS, JavaScript |
+| Databases | SQL, MySQL |
+| Networking and infrastructure | Cisco Packet Tracer, Windows |
+| Data analytics | Power BI |
+| Editor | Visual Studio Code |
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## Projects
+
+<!-- PROJECTS:START -->
+<p align="center">
+  <a href="https://github.com/anthonypenapalomino8-prog/sentinel-x"><img src="assets/generated/project-sentinel-x.svg?v=e6a47065" width="420" alt="sentinel-x: Defensive vulnerability management platform that correlates real scanner findings with assets and explains remediation priority. FastAPI, Next.js, PostgreSQL."></a>
+</p>
+<!-- PROJECTS:END -->
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## GitHub activity
+
+<p align="center">
+  <img src="assets/generated/stats.svg" width="100%" alt="Public repository statistics and most used languages">
+</p>
+<p align="center">
+  <img src="assets/generated/activity.svg" width="100%" alt="Contributions, streaks and weekly activity for the past year">
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Build with care. Verify before you claim.">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=anthonypenapalomino8-prog&label=Profile+views&color=0e7490&style=flat" alt="Profile views">
+</p>
